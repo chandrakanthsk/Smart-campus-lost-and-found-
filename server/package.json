@@ -1,0 +1,26 @@
+{
+  "name": "campfound-server",
+  "version": "1.0.0",
+  "description": "CampFound Smart Campus Lost and Found Management System API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "admin:invite": "node scripts/manage-admin.js invite",
+    "admin:invites": "node scripts/manage-admin.js invites",
+    "admin:revoke": "node scripts/manage-admin.js revoke",
+    "admin:list": "node scripts/manage-admin.js list",
+    "admin:deactivate": "node scripts/manage-admin.js deactivate",
+    "admin:reactivate": "node scripts/manage-admin.js reactivate",
+    "admin:reset": "node scripts/manage-admin.js reset",
+    "reset-admin-password": "node scripts/manage-admin.js reset",
+    "seed-demo": "node scripts/seed-demo.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0"
+  }
+}

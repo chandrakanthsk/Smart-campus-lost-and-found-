@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+client/dist/
+
+# Environment & secrets
+.env
+.env.*
+server/.env
+server/.env.*
+client/.env
+client/.env.*
+
+# Runtime database, keys & backups
+server/data/*.db
+server/data/*.db-wal
+server/data/*.db-shm
+server/data/.invite_key
+server/data/backups/

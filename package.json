@@ -1,0 +1,17 @@
+{
+  "name": "campfound-smart-campus",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CampFound - Smart Campus Lost and Found Management System (Lost on Campus. Found with CampFound.)",
+  "scripts": {
+    "start": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "admin:invite": "npm --prefix server run admin:invite",
+    "admin:invites": "npm --prefix server run admin:invites",
+    "admin:revoke": "npm --prefix server run admin:revoke",
+    "admin:list": "npm --prefix server run admin:list",
+    "admin:deactivate": "npm --prefix server run admin:deactivate",
+    "admin:reactivate": "npm --prefix server run admin:reactivate",
+    "admin:reset": "npm --prefix server run admin:reset"
+  }
+}

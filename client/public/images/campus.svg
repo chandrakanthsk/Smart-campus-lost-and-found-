@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" viewBox="0 0 800 500" width="3840" height="2400">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#103b35"/>
+      <stop offset=".29" stop-color="#3b8272"/>
+      <stop offset=".57" stop-color="#b6d6a2"/>
+      <stop offset=".81" stop-color="#ffcb87"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffda85" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffda85" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#ffdfa1"/><stop offset="1" stop-color="#c48357"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-2-20-23 4 14-22-10 3 13-23-8 4 12-24-6 3L0-108 11-75 5-78 17-54 9-58 22-35 12-38 26-16 3-20 2 0Z"/>
+    <g id="grove">
+      <use href="#pine" transform="translate(0 0) scale(.8)"/>
+      <use href="#pine" x="24"/>
+      <use href="#pine" transform="translate(51 0) scale(.64)"/>
+      <use href="#pine" transform="translate(78 0) scale(1.28)"/>
+      <use href="#pine" x="103"/>
+    </g>
+    <pattern id="windows" width="28" height="39" patternUnits="userSpaceOnUse">
+      <path fill="#285451" d="M6 32V13a8 8 0 0 1 16 0v19Z"/>
+      <path stroke="#f4c783" d="M14 7v25M6 15h16"/>
+    </pattern>
+    <g id="wing">
+      <path fill="url(#wall)" d="M0 0h190v125H0z"/>
+      <path fill="url(#windows)" d="M9 0h168v117H9z"/>
+      <path stroke="#ffe9b8" stroke-width="4" d="M0 37h190M0 76h190"/>
+      <path fill="#214944" d="M-9 0 8-24h182V0z"/>
+      <path stroke="#ffbd77" stroke-width="3" d="M8-24h182"/>
+    </g>
+    <path id="bird" d="M0 0q8-2 13 6 2-8 13-11-10 5-12 15Q8 2 0 0" fill="#153f38"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      .flight{animation:fly 5s ease-in-out both}
+      .route{animation:trace 4s ease-out both}
+      .marker{animation:land 1s ease-out both}
+    }
+    @keyframes fly{from{transform:translate(-60px,18px)}}
+    @keyframes trace{from{stroke-dashoffset:120}}
+    @keyframes land{from{transform:translateY(-18px);opacity:0}}
+  </style>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="590" cy="258" r="240" fill="url(#light)"/>
+  <circle cx="590" cy="258" r="79" fill="#fff0ba"/>
+  <g fill="#ffeac0" opacity=".45">
+    <path d="M380 241l185-5 61 5zm206-28 214-6v6zm-586 6 184 5H0zm50-42 182 4-100 2z"/>
+  </g>
+  <g class="flight"><use href="#bird" x="511" y="139"/><use href="#bird" x="550" y="120"/><use href="#bird" transform="translate(560 155) scale(.65)"/></g>
+  <path fill="#76a788" d="M0 192l85 47 50-13 135 64 98-16 145 47 132-71 31 3 124-71v318H0Z"/>
+  <path fill="#488678" d="M0 234q90 16 189 61l109-29 180 77 127-37 195-79v273H0Z"/>
+  <g fill="#30695e">
+    <use href="#grove" x="30" y="367"/><use href="#grove" x="136" y="386"/>
+    <use href="#grove" x="600" y="400"/><use href="#grove" x="710" y="353"/>
+  </g>
+  <use href="#wing" x="177" y="312"/><use href="#wing" transform="translate(623 312) scale(-1 1)"/>
+  <path fill="url(#wall)" d="M354 302V207h92v95Z"/>
+  <path fill="#b57751" d="M354 207h18v95h-18z"/>
+  <path fill="#163e39" d="M342 208q46-27 58-76 12 49 58 76Z"/>
+  <path fill="#397364" d="M400 132q12 49 58 76h-60Z"/>
+  <circle cx="400" cy="242" r="23" fill="#fff0bf" stroke="#214942" stroke-width="5"/>
+  <path d="M389 234l11 8 13-10" stroke="#214942" stroke-width="3" fill="none"/>
+  <path fill="#ffe1a9" d="M314 323l86-52 86 52v110H314Z"/>
+  <path fill="#9b6048" d="M322 329h156v104H322Z"/>
+  <path fill="#153d38" d="M373 433v-57a27 27 0 0 1 54 0v57Z"/>
+  <path stroke="#ffe1a9" stroke-width="14" d="M332 329v99m26-99v99m84-99v99m26-99v99"/>
+  <path d="M303 324l97-57 97 57Z" fill="#20564b" stroke="#ffdda0" stroke-width="6"/>
+  <circle cx="400" cy="303" r="9" fill="#ffdb90"/>
+  <path stroke="#ffe4ae" stroke-width="5" d="M313 427h174m-182 8h190"/>
+  <path d="M0 385Q127 356 298 433L400 440Q714 388 800 342V500H0" fill="#16483f"/>
+  <path fill="#dfae73" d="M363 438h74q-99 8 26 21t67 41H302q183-16 92-28t-31-34"/>
+  <g fill="#123f38">
+    <use href="#grove" transform="translate(54 465) scale(1.65)"/><use href="#grove" transform="translate(579 475) scale(1.4)"/>
+  </g>
+  <g fill="#092e2b">
+    <use href="#grove" transform="translate(-100 480) scale(2.5)"/><use href="#grove" transform="translate(667 507) scale(2.35)"/>
+    <path d="M0 385q160 35 339 92Q561 511 800 387v113H0Z"/>
+  </g>
+  <path class="route" d="M-10 120C115 68 109 220 225 169S181 56 206 128Q229 193 385 115" stroke="#edffbc" stroke-width="2" stroke-dasharray="5 7" fill="none"/>
+  <g class="marker">
+    <path fill="#c9f56a" fill-rule="evenodd" d="M400 132q-35-34-35-57a35 35 0 1 1 70 0q0 23-35 57M386 75a14 14 0 1 0 28 0 14 14 0 1 0-28 0"/>
+  </g>
+</svg>
